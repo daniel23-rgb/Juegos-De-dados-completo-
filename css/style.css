@@ -1,0 +1,88 @@
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght@100..900&family=Sekuya&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+main {
+    padding: 30px;
+}
+
+.formulario{
+    display: flex;
+    font-size: 1.rem;
+    height: 200px;
+    width: 1305px;
+    border: 2px solid lightgray;
+    border-radius: 7px;
+    padding: 15px;
+    padding-top:20px;
+}
+
+.panel {
+    height: 45vh;
+    border: 2px solid lightgray;
+    border-radius: 7px;
+    padding: 15px;
+}
+
+section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+.dados {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 30px;
+}
+
+.dados img {
+    width: 100%;
+    padding: 15px;
+}
+
+.jugador {
+    display: flex;
+    justify-content: space-between ;
+    margin-bottom: 15px;
+}
+.jugador p {
+    font-size: 1.5;
+    font-weight: bold;
+    font-family: "Sekuya", system-ui;
+}
+.btn{
+    padding: 7px 10px;
+    border: 3px solid blue;
+    border-radius: 45px;
+    transition: all 0.3s;
+    cursor: pointer;
+    background: white;
+    font-size: 1em;
+    font-weight: 550;
+    align-items: center;
+}
+
+.btn:hover {
+    background: blue;
+    color: white;
+}
+.vuelta{
+    margin-left: 200px;
+}
+.boton{
+    text-align: center;
+}
+.sino{
+    margin-top: 10px;
+}
+.pregunta{
+    margin-top: 10px;
+}
+.vuelta{
+    display: none;
+}

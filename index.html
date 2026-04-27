@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Triple Fortuna</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <main>
+        <section class="formulario">
+            <form>
+                <div>
+                    <label for="j1">Digite el nombre del primer jugador:</label>
+                    <input type="text" id="j1">
+                </div>
+                <br>
+                    <div>
+                        <label for="j2">Digite el nombre del segundo jugador:</label>
+                        <input type="text" id="j2">
+                    </div>
+                    <br>
+                    <div>
+                        <label for="rondas">Digite el número de rondas:</label>
+                        <input type="number" id="rondas">
+                    </div>
+                    <br>
+                <div class="boton">
+                    <button type="button" class="btn" id="btncomenzar">Haga click para comenzar el juego</button>
+                </div>
+            </form>
+            <div class="vuelta">
+                <p>Resultado: <span id="resultado"></span></p>
+                <p class="pregunta">¿Quieres jugar otra ronda?</p>
+                <div class="sino">
+                <button type="button" class="btn" id="btns">si</button>
+                <button type="button" class="btn" id="btnn">no</button>
+                </div>
+            </div>
+        </section>
+        <br>
+        <section>
+            <div class="panel">
+                <div class="jugador">
+                    <p>jugador 1: <span id="nj1"></span></p>
+                    <p>Puntaje: <span id="puntaje1">0</span></p>
+                </div>
+                <div class="dados">
+                    <img id="img1j1" src="imagenes/dadof.jpeg" alt="">
+                    <img id="img2j1" src="imagenes/dadof.jpeg" alt="">
+                    <img id="img3j1" src="imagenes/dadof.jpeg" alt="">
+                </div>
+                <div class="boton">
+                    <button id="btnj1" class="btn" type="button" disabled>Lanzar los dados</button>
+                </div>
+            </div>
+                <div class="panel">
+                <div class="jugador">
+                    <p>jugador 2: <span id="nj2"></span></p>
+                    <p>Puntaje: <span id="puntaje2">0</span></p>
+                </div>
+                <div class="dados">
+                    <img id="img1j2" src="imagenes/dadof.jpeg" alt="">
+                    <img id="img2j2" src="imagenes/dadof.jpeg" alt="">
+                    <img id="img3j2" src="imagenes/dadof.jpeg" alt="">
+                </div>
+                <div class="boton">
+                    <button id="btnj2" class="btn" type="button" disabled>Lanzar los dados</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
